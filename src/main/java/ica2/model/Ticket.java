@@ -73,4 +73,14 @@ public sealed abstract class Ticket {
         return ticket_id;
     }
 
+    public final int effortEstimate() {
+        return baseEffort() + effortAdjustment();
+    }
+
+    protected int baseEffort() {
+        return 1;   // threshold
+    }
+
+    protected abstract int effortAdjustment();
+
 }
