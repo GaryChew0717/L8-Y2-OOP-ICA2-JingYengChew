@@ -1,4 +1,4 @@
-package ICA2;
+package ica2.api;
 
 import ICA2.model.Agent;
 import ICA2.model.Status;

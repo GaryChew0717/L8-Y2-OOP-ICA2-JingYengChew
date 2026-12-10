@@ -1,4 +1,4 @@
-package ICA2;
+package ica2.api;
 
 import ica2.model.Ticket;
 
