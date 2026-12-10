@@ -52,6 +52,25 @@ public sealed abstract class Ticket {
         return new HashSet<>(tags);
     }
 
+    @Override
+    public final boolean equals(Object obj) {
+        if(this == obj)
+        {
+            return true;
+        }
 
+        if(!(obj instanceof Ticket))
+        {
+            return false;
+        }
+
+        Ticket other = (Ticket) obj;
+        return this.ticket_id == other.ticket_id;
+    }
+
+    @Override
+    public final int hashCode() {
+        return ticket_id;
+    }
 
 }
